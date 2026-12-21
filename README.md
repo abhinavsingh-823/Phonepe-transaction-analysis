@@ -28,16 +28,8 @@ An interactive Power BI dashboard and report on 300,000 payment transactions fro
 
 ## Tools
 
-Power BI Desktop, Power Query (M), DAX, Excel
+Power BI Desktop, Power Query, DAX, Excel
 
-## Repository structure
-
-```
-data/        Phonepe-Final-Dataset.xlsx
-dashboard/   PhonePe_Analysis.pbix
-report/      PhonePe_Analysis_Report.pdf
-images/      charts used in this README
-```
 
 ## Data model
 
