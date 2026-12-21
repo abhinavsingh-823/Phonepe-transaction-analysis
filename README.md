@@ -3,7 +3,7 @@
 An interactive Power BI dashboard and report on 300,000 payment transactions from 2024: what drives transaction value, how payments succeed or fail, and who the users are.
 
 > Learning project on a sample dataset. Not affiliated with or endorsed by PhonePe.
-![Dashboard preview](dashboard.png)
+![Dashboard preview](Dashboard.png)
 ## Key findings
 
 | Metric | Value |
